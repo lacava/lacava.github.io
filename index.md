@@ -10,13 +10,7 @@ Assistant Professor \
 Boston Children's Hospital \
 Harvard Medical School \
 william.lacava@childrens.harvard.edu \
-[Lab site](https://cavalab.org) -
-[Scholar](https://scholar.google.com/citations?hl=en&user=iZB7inEAAAAJ) - 
+[Cava Lab](https://cavalab.org) -
 [Github](https://github.com/lacava) -
-[Bluesky](https://bsky.app/profile/lacava.bsky.social)
+[Google Scholar](https://scholar.google.com/citations?hl=en&user=iZB7inEAAAAJ) - 
 
----
-
-I run the [Cava Lab](https://cavalab.org). 
-We work to make AI technology deployed in health systems more fair, interpretable, and accessible. 
-If you're looking to do a post-doc, graduate or undergraduate studies about interpretability, fairness, ML and health informatics, [see here](https://cavalab.org/join).

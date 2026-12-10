@@ -8,6 +8,8 @@ source "https://rubygems.org"
 # This will help ensure the proper Jekyll version is running.
 # Happy Jekylling!
 gem "jekyll", "~> 4.2.0"
+# Ruby 3.x no longer ships webrick, which "jekyll serve" needs
+gem "webrick", "~> 1.8"
 # https://github.com/riggraz/no-style-please
 gem "no-style-please"
 # analytics
@@ -23,6 +25,10 @@ gem 'jekyll-redirect-from'
 # If you have any plugins, put them here!
 group :jekyll_plugins do
   gem "jekyll-feed", "~> 0.12"
+  # lets the remote_theme in _config.yml (no-style-please) load when previewing locally
+  gem "jekyll-remote-theme"
+  # the current no-style-please theme loads jektex (LaTeX math) as a dependency
+  gem "jektex"
 end
 
 # Windows and JRuby does not include zoneinfo files, so bundle the tzinfo-data gem

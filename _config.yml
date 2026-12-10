@@ -32,6 +32,7 @@ theme_config:
     date_format: "%Y-%m-%d" # customize how date is formatted
     show_description: false # show blog description in home page
 plugins:
+  - jekyll-remote-theme
   - jekyll-feed 
   - jekyll-analytics
   - jekyll-redirect-from
